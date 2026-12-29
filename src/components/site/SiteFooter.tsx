@@ -1,3 +1,4 @@
+import { OPERATORS_ENABLED } from "@/lib/site-features";
 import { Link, type LinkProps } from "@tanstack/react-router";
 
 import { Logo } from "./Logo";
@@ -18,10 +19,9 @@ const GROUPS: { title: string; links: { label: string; to?: To; href?: string }[
   {
     title: "Solutions",
     links: [
-      { label: "EPC & Engineering", to: "/solutions/epc-engineering" },
-      { label: "Process Consultancies", to: "/solutions/consultancies" },
+      { label: "EPC & Engineering Consultancies", to: "/solutions/epc-engineering" },
       { label: "Equipment Manufacturers", to: "/solutions/manufacturers" },
-      { label: "Operators", to: "/solutions/operators" },
+      ...(OPERATORS_ENABLED ? [{ label: "Operators", to: "/solutions/operators" as const }] : []),
       { label: "Workflow Comparison", to: "/solutions/workflow-comparison" },
       { label: "Pricing", to: "/pricing" },
     ],

@@ -1,4 +1,5 @@
-import { createFileRoute } from "@tanstack/react-router";
+import { OPERATORS_ENABLED } from "@/lib/site-features";
+import { createFileRoute, redirect } from "@tanstack/react-router";
 
 import operatingFacility from "@/assets/operating-facility.jpg";
 import {
@@ -16,6 +17,9 @@ const DESCRIPTION =
   "OmniSEP supports operators and in-house technical departments carrying out separator sizing checks and engineering studies on existing and planned facilities.";
 
 export const Route = createFileRoute("/solutions/operators")({
+  beforeLoad: () => {
+    if (!OPERATORS_ENABLED) throw redirect({ to: "/solutions", statusCode: 302 });
+  },
   head: () => meta({ title: TITLE, description: DESCRIPTION, path: "/solutions/operators" }),
   component: Page,
 });

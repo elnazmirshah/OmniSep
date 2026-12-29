@@ -1,3 +1,4 @@
+import { OPERATORS_ENABLED } from "@/lib/site-features";
 import { Link, createFileRoute } from "@tanstack/react-router";
 
 import {
@@ -11,8 +12,9 @@ import {
 } from "@/components/site/ui";
 
 const TITLE = "Solutions for engineering teams | OmniSEP";
-const DESCRIPTION =
-  "How EPC companies, process engineering consultancies, equipment manufacturers and operators apply OmniSEP to separator sizing, design iteration and engineering documentation.";
+const DESCRIPTION = OPERATORS_ENABLED
+  ? "How EPC companies, engineering consultancies, equipment manufacturers and operators apply OmniSEP to separator design."
+  : "How EPC companies, engineering consultancies and equipment manufacturers apply OmniSEP to separator sizing, design iteration and engineering documentation.";
 
 export const Route = createFileRoute("/solutions/")({
   head: () => meta({ title: TITLE, description: DESCRIPTION, path: "/solutions" }),
@@ -23,10 +25,10 @@ const TEAMS = [
   {
     n: "01",
     to: "/solutions/epc-engineering" as const,
-    title: "EPC & Engineering Companies",
-    lead: "Accelerate separator sizing and design iterations during project engineering.",
+    title: "EPC & Engineering Consultancies",
+    lead: "Accelerate separator sizing and maintain consistent engineering deliverables across projects and clients.",
     context:
-      "Project engineering rarely settles on the first separator design. Process data changes, criteria are revised and each revision demands the same calculation work again.",
+      "Project engineering and consultancy studies rarely settle on the first separator design. A repeatable method keeps design criteria, revisions and client deliverables consistent.",
     fit: [
       "Repeat a sizing calculation as project data develops",
       "Keep the design basis visible across revisions",
@@ -35,19 +37,6 @@ const TEAMS = [
   },
   {
     n: "02",
-    to: "/solutions/consultancies" as const,
-    title: "Process Engineering Consultancies",
-    lead: "Create consistent engineering calculations and deliverables across projects.",
-    context:
-      "Consultancy work moves between clients and project practices, and consistency of method matters as much as the individual result.",
-    fit: [
-      "Apply an explicit, adjustable design basis per client",
-      "Reproduce a calculation for review or audit",
-      "Issue deliverables in a consistent structure",
-    ],
-  },
-  {
-    n: "03",
     to: "/solutions/manufacturers" as const,
     title: "Equipment Manufacturers",
     lead: "Evaluate separator configurations efficiently during equipment design.",
@@ -59,8 +48,8 @@ const TEAMS = [
       "Support proposals with structured design output",
     ],
   },
-  {
-    n: "04",
+  ...(OPERATORS_ENABLED ? [{
+    n: "03",
     to: "/solutions/operators" as const,
     title: "Operators & Technical Departments",
     lead: "Support separator evaluation and engineering studies across operating facilities.",
@@ -71,7 +60,7 @@ const TEAMS = [
       "Run study cases with controlled assumptions",
       "Record the basis alongside the outcome",
     ],
-  },
+  }] : []),
 ];
 
 function SolutionsPage() {

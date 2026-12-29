@@ -1,3 +1,4 @@
+import { OPERATORS_ENABLED } from "@/lib/site-features";
 import { createFileRoute, Link } from "@tanstack/react-router";
 
 import { HeroSchematic } from "@/components/diagrams/HeroSchematic";
@@ -455,21 +456,17 @@ function Configurations() {
 
 const AUDIENCES = [
   {
-    title: "EPC & Engineering Companies",
-    body: "Accelerate separator sizing and design iterations during project engineering.",
-  },
-  {
-    title: "Process Engineering Consultancies",
-    body: "Create consistent engineering calculations and deliverables across projects.",
+    title: "EPC & Engineering Consultancies",
+    body: "Accelerate separator sizing and design iterations while keeping calculations and deliverables consistent across projects and clients.",
   },
   {
     title: "Equipment Manufacturers",
     body: "Evaluate separator configurations efficiently during equipment design.",
   },
-  {
+  ...(OPERATORS_ENABLED ? [{
     title: "Operators",
     body: "Support separator evaluation and engineering studies across operating facilities.",
-  },
+  }] : []),
 ];
 
 function Teams() {

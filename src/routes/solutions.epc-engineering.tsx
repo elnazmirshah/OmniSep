@@ -11,9 +11,9 @@ import {
   meta,
 } from "@/components/site/ui";
 
-const TITLE = "Separator design for EPC and engineering companies | OmniSEP";
+const TITLE = "Separator design for EPC and engineering consultancies | OmniSEP";
 const DESCRIPTION =
-  "OmniSEP supports EPC and engineering companies sizing separators repeatedly through project revisions, with a stated design basis behind every result.";
+  "OmniSEP supports EPC companies and engineering consultancies with repeatable separator sizing, consistent design criteria and defensible client deliverables.";
 
 export const Route = createFileRoute("/solutions/epc-engineering")({
   head: () => meta({ title: TITLE, description: DESCRIPTION, path: "/solutions/epc-engineering" }),
@@ -47,9 +47,9 @@ function Page() {
   return (
     <>
       <PageHeader
-        eyebrow="Solutions · EPC & Engineering"
+        eyebrow="Solutions · EPC & Engineering Consultancies"
         title="Separator sizing that survives project revisions"
-        intro="On EPC and detailed engineering work, separator sizing is rarely done once. Process data changes, design criteria are agreed late, and each change means the calculation and the datasheet have to be brought back into line."
+        intro="Across EPC projects and engineering consultancy studies, separator sizing is rarely done once. Process data changes, design criteria are revised, and each change must be reflected in the calculation and the datasheet. A consistent method keeps the design basis visible to project teams and clients."
       />
 
       <section className="bg-background py-16 lg:py-24">
@@ -116,7 +116,7 @@ function Page() {
             <div>
               <SectionLabel index="03">In practice</SectionLabel>
               <SectionHeading className="mt-5 text-foreground">
-                What project engineers use it for
+                What project engineers and consultants use it for
               </SectionHeading>
             </div>
             <ul className="space-y-4 self-end border-l border-border pl-6">
@@ -125,6 +125,8 @@ function Page() {
                 "Re-running a design when process data or design criteria change, without rebuilding a calculation.",
                 "Comparing configurations on weight before a design is fixed for procurement.",
                 "Issuing an engineering datasheet that corresponds to the design that produced it.",
+                "Showing clients the inputs, design criteria and results side by side for consistent review and handover.",
+                "Applying an explicit, adjustable design basis across client studies so another engineer can reproduce the calculation.",
               ].map((f) => (
                 <li key={f} className="text-[15px] leading-relaxed text-foreground">
                   {f}

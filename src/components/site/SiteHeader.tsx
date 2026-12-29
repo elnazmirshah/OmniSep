@@ -1,3 +1,4 @@
+import { OPERATORS_ENABLED } from "@/lib/site-features";
 import { Link, useRouterState, type LinkProps } from "@tanstack/react-router";
 
 type To = NonNullable<LinkProps["to"]>;
@@ -26,10 +27,9 @@ const NAV: NavItem[] = [
   {
     label: "Solutions",
     children: [
-      { to: "/solutions/epc-engineering", label: "EPC & Engineering", body: "Separator sizing through project revisions." },
-      { to: "/solutions/consultancies", label: "Process Consultancies", body: "Consistent method and deliverables across clients." },
+      { to: "/solutions/epc-engineering", label: "EPC & Engineering Consultancies", body: "Consistent separator sizing across projects and client studies." },
       { to: "/solutions/manufacturers", label: "Equipment Manufacturers", body: "Configuration comparison during equipment design." },
-      { to: "/solutions/operators", label: "Operators", body: "Separator evaluation and engineering studies." },
+      ...(OPERATORS_ENABLED ? [{ to: "/solutions/operators" as const, label: "Operators", body: "Separator evaluation and engineering studies." }] : []),
       { to: "/solutions/workflow-comparison", label: "Workflow Comparison", body: "Conventional separator calculations against OmniSEP." },
     ],
   },
