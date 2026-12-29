@@ -1,6 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 
-import vesselFabrication from "@/assets/vessel-fabrication.jpg";
+import refineryFacility from "@/assets/refinery-facility.webp";
 import { VesselCrossSection } from "@/components/diagrams/VesselCrossSection";
 import {
   Container,
@@ -53,11 +53,11 @@ function Page() {
 
       <section className="relative isolate overflow-hidden bg-navy py-20 text-navy-foreground lg:py-28">
         <img
-          src={vesselFabrication}
-          alt="Pressure vessel shell being welded on rollers in a fabrication workshop"
+          src={refineryFacility}
+          alt="Horizontal vessels and process equipment at an industrial facility"
           loading="lazy"
-          width={1600}
-          height={1200}
+          width={2048}
+          height={1152}
           className="absolute inset-0 -z-10 h-full w-full object-cover opacity-25"
         />
         <Container>

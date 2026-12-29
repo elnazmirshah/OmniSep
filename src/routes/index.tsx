@@ -12,8 +12,8 @@ import {
   meta,
 } from "@/components/site/ui";
 import omnisep2 from "@/assets/omnisep2.png";
-import processFacility from "@/assets/process-facility.jpg";
-import separatorVessel from "@/assets/separator-vessel.jpg";
+import processFacility from "@/assets/process-facility.webp";
+import separatorVessel from "@/assets/separator-vessel.webp";
 
 
 const TITLE = "OmniSEP: engineering-grade separator design software";
@@ -492,10 +492,10 @@ function Teams() {
           <figure className="overflow-hidden rounded-lg border border-border">
             <img
               src={processFacility}
-              alt="Process plant module with carbon steel piping, valves and structural steelwork"
+              alt="Horizontal vessel with piping and access platforms in a process facility"
               loading="lazy"
-              width={1600}
-              height={1008}
+              width={2047}
+              height={1365}
               className="block aspect-[4/3] w-full object-cover"
             />
             <figcaption className="border-t border-border bg-surface px-5 py-3 font-mono text-[11px] tracking-[0.1em] text-muted-foreground uppercase">
@@ -529,10 +529,10 @@ function Differentiation() {
           <figure className="overflow-hidden rounded-lg border border-border">
             <img
               src={separatorVessel}
-              alt="Horizontal pressure vessel separator on a skid at a gas processing facility"
+              alt="Industrial refinery with process equipment at sunset"
               loading="lazy"
-              width={1600}
-              height={1104}
+              width={2048}
+              height={1365}
               className="block aspect-[4/3] w-full object-cover"
             />
           </figure>
