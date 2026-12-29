@@ -1,6 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 
-import omnisep1 from "@/assets/omnisep1.png.asset.json";
+import omnisep1 from "@/assets/omnisep1.webp";
 import { HeroSchematic } from "@/components/diagrams/HeroSchematic";
 
 import {
@@ -100,7 +100,7 @@ function WorkflowPage() {
           <div className="grid items-center gap-12 lg:grid-cols-[minmax(0,1.15fr)_minmax(0,0.85fr)] lg:gap-16">
             <figure className="overflow-hidden rounded-lg border border-border bg-background shadow-sm">
               <img
-                src={omnisep1.url}
+                src={omnisep1}
                 alt="OmniSEP projects screen with the New Project and New Sizing controls and the recent projects panel"
                 loading="lazy"
                 className="block w-full"

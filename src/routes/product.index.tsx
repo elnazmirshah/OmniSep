@@ -1,6 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 
-import omnisep2 from "@/assets/omnisep2.png.asset.json";
+import omnisep2 from "@/assets/omnisep2.png";
 import {
   ButtonLink,
   Container,
@@ -135,7 +135,7 @@ function ProductPage() {
           </div>
           <figure className="mt-12 overflow-hidden rounded-lg border border-navy-line bg-background shadow-lg">
             <img
-              src={omnisep2.url}
+              src={omnisep2}
               alt="OmniSEP projects workspace showing separator sizing cases, weight analyses and recent project activity"
               loading="lazy"
               className="block w-full"

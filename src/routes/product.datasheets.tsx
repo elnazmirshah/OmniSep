@@ -1,6 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 
-import omnisep4 from "@/assets/omnisep4.png.asset.json";
+import omnisep4 from "@/assets/omnisep4.png";
 import {
   Container,
   DemoCta,
@@ -76,7 +76,7 @@ function DatasheetsPage() {
           </div>
           <figure className="mt-10 overflow-hidden rounded-lg border border-border bg-background shadow-sm">
             <img
-              src={omnisep4.url}
+              src={omnisep4}
               alt="OmniSEP two-phase separator sizing report showing process data, sizing assumptions, design conditions and vessel dimensions"
               loading="lazy"
               className="block w-full"

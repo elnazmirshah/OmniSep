@@ -1,6 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 
-import omnisep5 from "@/assets/omnisep5.png.asset.json";
+import omnisep5 from "@/assets/omnisep5.png";
 import {
   Container,
   DemoCta,
@@ -85,7 +85,7 @@ function WeightOptimisationPage() {
           </div>
           <figure className="mt-12 overflow-hidden rounded-lg border border-navy-line bg-background shadow-lg">
             <img
-              src={omnisep5.url}
+              src={omnisep5}
               alt="OmniSEP weight analysis screen with design specification inputs, separator schematic and a weight comparison chart"
               loading="lazy"
               className="block w-full"

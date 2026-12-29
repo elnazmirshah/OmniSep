@@ -2,7 +2,7 @@ import { createFileRoute } from "@tanstack/react-router";
 import { useServerFn } from "@tanstack/react-start";
 import { useState } from "react";
 
-import omnisep5 from "@/assets/omnisep5.png.asset.json";
+import omnisep5 from "@/assets/omnisep5.png";
 import { Field, FormError, Select, SubmitButton, TextArea, TextInput } from "@/components/site/form";
 import {
   ButtonLink,
@@ -230,7 +230,7 @@ function DemoPage() {
           </div>
           <figure className="mt-12 overflow-hidden rounded-lg border border-navy-line bg-background shadow-lg">
             <img
-              src={omnisep5.url}
+              src={omnisep5}
               alt="OmniSEP weight analysis screen with design specification inputs, separator schematic and a weight comparison chart"
               loading="lazy"
               className="block w-full"

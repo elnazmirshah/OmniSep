@@ -10,7 +10,7 @@ import {
   SectionLabel,
   meta,
 } from "@/components/site/ui";
-import omnisep2 from "@/assets/omnisep2.png.asset.json";
+import omnisep2 from "@/assets/omnisep2.png";
 import processFacility from "@/assets/process-facility.jpg";
 import separatorVessel from "@/assets/separator-vessel.jpg";
 
@@ -364,7 +364,7 @@ function ProductShowcase() {
 
         <figure className="mt-14 overflow-hidden rounded-lg border border-navy-line bg-background shadow-lg">
           <img
-            src={omnisep2.url}
+            src={omnisep2}
             alt="OmniSEP projects workspace listing separator sizing cases and weight analyses with recent project activity"
             loading="lazy"
             className="block w-full"

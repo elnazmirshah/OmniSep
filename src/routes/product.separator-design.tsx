@@ -1,6 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 
-import omnisep3 from "@/assets/omnisep3.png.asset.json";
+import omnisep3 from "@/assets/omnisep3.png";
 import { VesselCrossSection } from "@/components/diagrams/VesselCrossSection";
 
 import {
@@ -72,7 +72,7 @@ function ConfigurationsPage() {
           <div className="grid items-center gap-12 lg:grid-cols-[minmax(0,1.15fr)_minmax(0,0.85fr)] lg:gap-16">
             <figure className="overflow-hidden rounded-lg border border-border bg-background shadow-sm">
               <img
-                src={omnisep3.url}
+                src={omnisep3}
                 alt="OmniSEP design criteria screen with separator schematic and vertical and horizontal separator criteria"
                 loading="lazy"
                 className="block w-full"
