@@ -1,4 +1,4 @@
-import heroSchematic from "@/assets/hero-schematic.webp";
+import heroSchematic from "@/assets/header2.jpeg";
 
 export function HeroSchematic({ className }: { className?: string }) {
   return (
