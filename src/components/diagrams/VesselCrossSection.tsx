@@ -1,6 +1,6 @@
-import lv from "@/assets/separator-lv.webp";
-import ll from "@/assets/separator-ll.webp";
-import llv from "@/assets/separator-llv.webp";
+import lv from "@/assets/LV (2).jpeg";
+import ll from "@/assets/LL (2).jpeg";
+import llv from "@/assets/LLV (2).jpeg";
 
 type Variant = "LV" | "LL" | "LLV";
 
