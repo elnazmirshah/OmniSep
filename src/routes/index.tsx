@@ -439,11 +439,13 @@ function Configurations() {
 
         <div className="mt-14 grid gap-px overflow-hidden rounded-lg border border-border bg-border lg:grid-cols-3">
           {CONFIGS.map((c) => (
-            <article key={c.code} className="bg-background p-7 lg:p-8">
+            <article key={c.code} className="flex flex-col bg-background p-7 lg:p-8">
               <p className="label-mono text-muted-foreground">{c.duty}</p>
               <h3 className="mt-3 text-lg font-semibold text-foreground">{c.code}</h3>
               <p className="mt-2 text-[0.95rem] leading-relaxed text-muted-foreground">{c.body}</p>
-              <VesselCrossSection variant={c.variant} className="mt-8 w-full" />
+              <div className="mt-auto pt-8">
+                <VesselCrossSection variant={c.variant} uniform />
+              </div>
             </article>
           ))}
         </div>

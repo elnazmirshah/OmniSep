@@ -86,11 +86,13 @@ function Page() {
           </SectionHeading>
           <div className="mt-12 grid gap-px overflow-hidden rounded-lg border border-border bg-border lg:grid-cols-3">
             {OPTIONS.map((o) => (
-              <article key={o.label} className="bg-background p-7 lg:p-8">
+              <article key={o.label} className="flex flex-col bg-background p-7 lg:p-8">
                 <p className="label-mono text-accent">{o.label}</p>
                 <h3 className="mt-3 text-lg font-semibold text-foreground">{o.duty}</h3>
                 <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{o.body}</p>
-                <VesselCrossSection variant={o.variant} className="mt-8 w-full" />
+                <div className="mt-auto pt-8">
+                <VesselCrossSection variant={o.variant} uniform />
+              </div>
               </article>
             ))}
           </div>

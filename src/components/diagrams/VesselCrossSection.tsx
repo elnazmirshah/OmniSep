@@ -14,12 +14,21 @@ export function VesselCrossSection({
   variant,
   className,
   onDark = false,
+  uniform = false,
 }: {
   variant: Variant;
   className?: string;
   onDark?: boolean;
+  uniform?: boolean;
 }) {
   const diagram = diagrams[variant];
+  if (uniform) {
+    return (
+      <div className={`flex aspect-[2/1] w-full items-center justify-center p-2 ${className ?? ""}`}>
+        <img src={diagram.src} alt={diagram.alt} className="block h-full w-full object-contain" />
+      </div>
+    );
+  }
   return (
     <img
       src={diagram.src}
